@@ -1,3 +1,6 @@
+# Question:
+# Write a program to swap two numbers without taking a temporary variable.
+
 x=10
 y=20
 print("Before swapping :")
